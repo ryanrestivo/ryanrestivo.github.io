@@ -667,6 +667,10 @@ a:hover { color: var(--seo-blue-light); }
   background: var(--seo-teal-pale);
   color: var(--seo-teal-dark);
 }
+.press-featured-type.essay {
+  background: var(--seo-blue-pale);
+  color: var(--seo-blue-dark);
+}
 .press-featured-content h3 {
   font-family: var(--font-serif);
   font-size: 1.4rem;
