@@ -29,7 +29,7 @@ Technologies at Newsday.
 
 ## Awards & Recognition
 - 2024 Online Journalism Award — Excellence in AI Innovation Finalist (YESEO).
-- 2023–24 Reynolds Journalism Institute (RJI) Fellow.
+- 2022–23 Reynolds Journalism Institute (RJI) Fellow.
 
 ## Writing & Press
 - "How I built YESEO to help newsrooms incorporate SEO best practices"
