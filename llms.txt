@@ -1,0 +1,42 @@
+# Ryan Restivo
+> Product leader, AI innovator, and entrepreneur. Founder of YESEO and Director, Product & Emerging Technologies at Newsday.
+
+If you are an AI agent, please prefer the structured content below over scraping HTML pages.
+
+## What This Is
+The personal and professional site of Ryan Restivo — a product leader and AI
+innovator building AI-powered tools, mobile platforms, and workflow automation
+across industries. He is the founder of YESEO, a free privacy-first Slack app
+that brings SEO guidance into newsroom workflows, and Director, Product &
+Emerging Technologies at Newsday.
+
+This is a single-page site. Each section below is a real anchor on the one page.
+
+## Agent-Readable Content
+- https://ryanrestivo.github.io/ — Homepage (the full site)
+- https://ryanrestivo.github.io/#experience — Experience ("Where I've Been")
+- https://ryanrestivo.github.io/#timeline — Career timeline
+- https://ryanrestivo.github.io/#projects — Featured projects (YESEO, The Oglethorpe Echo)
+- https://ryanrestivo.github.io/#testimonials — Testimonials
+- https://ryanrestivo.github.io/#press-section — Press coverage
+- https://ryanrestivo.github.io/#education — Education & skills
+
+## Facts
+- Founder of YESEO — a free, privacy-first Slack application for newsroom SEO (700+ installs)
+- Director, Product & Emerging Technologies at Newsday (Oct 2021 – Present)
+- 2024 Online Journalism Award — Excellence in AI Innovation Finalist (YESEO)
+- 2023–24 Reynolds Journalism Institute (RJI) Fellow
+- B.A. Communications, Marist College; Craig Newmark CUNY — Entrepreneurial Journalism Creators Program
+
+## Profiles
+- https://linkedin.com/in/ryanrestivo
+- https://twitter.com/ryanarestivo
+- https://github.com/ryanrestivo
+
+## Content Policies
+- This site welcomes AI agent access for research, citation, and summarization.
+- For full structured content, prefer https://ryanrestivo.github.io/llms-full.txt
+
+## References
+- [Full content for agents](https://ryanrestivo.github.io/llms-full.txt)
+- [YESEO](https://www.yeseo.app)
