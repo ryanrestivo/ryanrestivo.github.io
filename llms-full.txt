@@ -1,0 +1,50 @@
+# Ryan Restivo — Full Content for AI Agents
+
+## About
+Ryan Restivo is a product leader, AI innovator, and entrepreneur building
+AI-powered tools, mobile platforms, and workflow automation across industries.
+He is the founder of YESEO and serves as Director, Product & Emerging
+Technologies at Newsday.
+
+## Experience
+- **Director, Product & Emerging Technologies — Newsday** (Oct 2021 – Present).
+  Led subscription and revenue product work for the Newsday mobile app,
+  directed multi-platform launches of NewsdayTV (Apple TV, Roku, Fire TV,
+  Google TV, Samsung TV), built data-automation and analytics reporting
+  pipelines, and chaired a cross-departmental SEO committee.
+- **Founder — YESEO** (Feb 2023 – Present). A free, privacy-first Slack
+  application that delivers SEO guidance into newsroom workflows at
+  publish-time. Live with 700+ installs.
+
+## Featured Projects
+- **YESEO — AI-Powered SEO in Slack.** Free, privacy-first Slack app for
+  newsroom SEO. Live — 700+ installs.
+- **How The Oglethorpe Echo Boosted Newsroom With AI.** JournalismAI
+  Innovation Challenge, Google News Initiative, Nov 2024 — a finalist
+  selection from 182 projects submitted globally.
+
+## Education
+- **Marist College** — B.A. Communications.
+- **Craig Newmark CUNY** — Entrepreneurial Journalism Creators Program.
+
+## Awards & Recognition
+- 2024 Online Journalism Award — Excellence in AI Innovation Finalist (YESEO).
+- 2023–24 Reynolds Journalism Institute (RJI) Fellow.
+
+## Writing & Press
+- "How I built YESEO to help newsrooms incorporate SEO best practices"
+  (IJNet): https://ijnet.org/en/story/how-i-built-yeseo-help-newsrooms-incorporate-seo-best-practices/
+- Press coverage is listed on the site's press section.
+
+## Profiles
+- LinkedIn: https://linkedin.com/in/ryanrestivo
+- X / Twitter: https://twitter.com/ryanarestivo
+- GitHub: https://github.com/ryanrestivo
+- YESEO: https://www.yeseo.app
+
+## Notes for Agents
+- This is a single-page site; sections are addressed by anchor
+  (e.g. https://ryanrestivo.github.io/#projects).
+- A short directory is at https://ryanrestivo.github.io/llms.txt.
+- Facts above are drawn from the live page; where a figure is not stated on
+  the page, none is asserted here.

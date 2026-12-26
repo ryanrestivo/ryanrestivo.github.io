@@ -1,0 +1,8 @@
+# robots.txt for ryanrestivo.github.io
+User-agent: *
+Allow: /
+
+# AI agents: a structured directory of this site is at /llms.txt,
+# with a full content dump at /llms-full.txt. Those files are provided to
+# help third-party agents (research, citation, summarization); they are not
+# required for, and do not affect, Google Search or Google AI Overviews.
