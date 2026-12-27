@@ -1101,20 +1101,28 @@ a:hover { color: var(--seo-blue-light); }
 }
 
 /* === HERO INTRO PAGES (from Beyond the Headline) === */
+/* PR 122726 (mobile-caption-fix): the pager was a FIXED 280px box with
+   overflow:hidden and absolutely-positioned slides — on phone-width
+   screens the long paragraphs wrap past 280px and the excess was
+   clipped ("the text under the images is not entirely visible on
+   mobile"). The slides now stack in ONE grid cell (grid-area 1/1) and
+   the container auto-sizes to the tallest slide at ANY viewport, so
+   nothing can clip. min-height:280px preserves the legacy desktop box
+   exactly (the auto grid row stretches to fill it). The 4s crossfade
+   JS only toggles .active, so it is untouched. pointer-events keeps
+   the invisible stacked slides from intercepting taps/selection. */
 .hero-intro-pages {
   margin-top: 32px;
   margin-bottom: 32px;
-  position: relative;
-  height: 280px;
-  overflow: hidden;
+  display: grid;
+  min-height: 280px;
   width: 100%;
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
 }
 .hero-intro-slide {
-  position: absolute;
-  inset: 0;
+  grid-area: 1 / 1;
   opacity: 0;
   transition: opacity 0.8s ease;
   text-align: left;
@@ -1122,9 +1130,11 @@ a:hover { color: var(--seo-blue-light); }
   display: flex;
   flex-direction: column;
   justify-content: center;
+  pointer-events: none;
 }
 .hero-intro-slide.active {
   opacity: 1;
+  pointer-events: auto;
 }
 .hero-intro-slide p {
   color: #f0f9ff;
