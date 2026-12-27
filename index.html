@@ -793,6 +793,25 @@ document.querySelectorAll('.scroll-link').forEach(link => {
   });
 });
 
+// === RANDOMIZE HERO GALLERY ORDER (PR 122726) ===
+// Fisher-Yates shuffle of the track's <img> children BEFORE the
+// auto-swipe below captures the slide list, so every page load shows
+// the photos in a different order. The auto-swipe counts slides
+// dynamically (modulo slides.length) and transforms by DOM position,
+// so no other JS changes. Pure randomness — no seed, no persistence.
+(function randomizeHeroGallery() {
+  const track = document.querySelector('.hero-photo-gallery-track');
+  if (!track) { return; }
+  const imgs = Array.from(track.children);
+  for (let i = imgs.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = imgs[i];
+    imgs[i] = imgs[j];
+    imgs[j] = tmp;
+  }
+  imgs.forEach(function (img) { track.appendChild(img); });
+})();
+
 // === PHOTO GALLERY (auto-swipe every 5s) ===
 const galleryTrack = document.querySelector('.hero-photo-gallery-track');
 if (galleryTrack) {
